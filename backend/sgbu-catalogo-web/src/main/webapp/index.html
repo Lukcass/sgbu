@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SGBU - Inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header>
+    <h1>SGBU - Sistema de Gestión de Biblioteca Universitaria</h1>
+    <nav>
+        <a href="libros">Catálogo</a>
+        <a href="libros?accion=nuevo">Registrar libro</a>
+    </nav>
+</header>
+<main>
+    <h2>Buscar en el catálogo</h2>
+    <!-- Formulario HTML que envia sus datos al servlet con el metodo GET -->
+    <form action="libros" method="get">
+        <input type="hidden" name="accion" value="buscar">
+        <label for="q">Título, autor, ISBN o materia</label>
+        <input type="text" id="q" name="q" required>
+        <button type="submit">Buscar</button>
+    </form>
+    <p><a href="libros">Ver todos los libros</a></p>
+</main>
+</body>
+</html>

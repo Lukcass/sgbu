@@ -1,0 +1,9 @@
+target/
+.idea/
+.vscode/
+*.class
+*.log
+src/main/resources/db.properties
+
+.env
+*.war

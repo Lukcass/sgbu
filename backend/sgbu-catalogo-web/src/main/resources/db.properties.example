@@ -1,0 +1,5 @@
+# Preferir variables de entorno SGBU_DB_URL, SGBU_DB_USER y SGBU_DB_PASSWORD.
+# Alternativa local: copiar como db.properties (no versionar ni distribuir el WAR con secretos).
+db.url=jdbc:postgresql://localhost:5432/sgbu
+db.usuario=postgres
+db.clave=
