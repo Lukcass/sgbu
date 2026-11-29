@@ -1,0 +1,4 @@
+# Copiar como db.properties o definir variables de entorno SGBU_DB_URL, SGBU_DB_USER, SGBU_DB_PASSWORD.
+db.url=jdbc:postgresql://localhost:5432/sgbu
+db.usuario=sgbu_app
+db.clave=
